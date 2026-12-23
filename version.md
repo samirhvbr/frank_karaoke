@@ -1,7 +1,7 @@
 # Version — samirhvbr fork of Frank Karaoke
 
-**Current version:** `0.1.0`
-**Upstream:** [akitaonrails/frank_karaoke](https://github.com/akitaonrails/frank_karaoke) @ `e689b915` (`master`) — 6 commits of ours past it
+**Current version:** `0.1.1`
+**Upstream:** [akitaonrails/frank_karaoke](https://github.com/akitaonrails/frank_karaoke) @ `3c676f94` (`v0.4.0`)
 
 The **first semver in this file is ours**, and that is not cosmetic: everything
 that reads a version here takes the first one it finds. Pointing that at the
@@ -29,6 +29,18 @@ Where this fork's CI runs: [`docs/ci.md`](docs/ci.md).
 
 Newest first. Each `##` heading is literally the commit subject. The upstream's
 own changelog, where it has one, is left alone: it is their record, not ours.
+
+## 0.1.1 - sync the fork with upstream v0.4.0
+
+Merged upstream `master` at `3c676f94`, the `v0.4.0` release commit, 12 commits
+after `e689b915`. It merged clean, with no upstream commit rewritten. The tree
+differs from `v0.4.0` only in `.claude/`, `.continue/`, `docs/ci.md` and this
+file.
+
+Four of our own pull requests come back with it: `youtube.com/live/` links, the
+reference side of the score reset, the stale audio comments and the removal of
+editor backup files. The rest is the upstream's follow-up to them and the
+release.
 
 ## 0.1.0 - docs/ci.md says where this fork's CI runs
 
